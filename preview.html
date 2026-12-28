@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lewis003 — GitHub Profile README Preview</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #e1141a;
+    }
+    body.light {
+      --bg: #ffffff;
+      --surface: #f6f8fa;
+      --border: #d0d7de;
+      --text: #1f2328;
+      --muted: #656d76;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .toolbar {
+      max-width: 896px;
+      margin: 0 auto 20px;
+      padding: 12px 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .toolbar strong { font-size: 14px; }
+    .toolbar span { font-size: 12px; color: var(--muted); }
+    button {
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 7px 14px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    button:hover { border-color: var(--accent); }
+    .readme-box {
+      max-width: 896px;
+      margin: 0 auto;
+      padding: 24px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--bg);
+    }
+    .readme-header {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: stretch;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .row:last-child { margin-bottom: 0; }
+    .row img {
+      display: block;
+      height: auto;
+    }
+    .full > img { width: 100%; }
+    .pair > img, .pair > a { width: 49%; display: block; }
+    .pair > a img { width: 100%; }
+    .links > a { width: 23.5%; display: block; }
+    .links > a img { width: 100%; }
+    @media (max-width: 640px) {
+      .pair, .links { flex-wrap: wrap; }
+      .pair > img, .pair > a { width: 100%; }
+      .links > a { width: 48%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <div>
+      <strong>Lewis003 / README.md</strong>
+      <span> · Local preview at GitHub README width (896px)</span>
+    </div>
+    <div>
+      <button id="toggle">Switch to Light Mode</button>
+    </div>
+  </div>
+
+  <main class="readme-box">
+    <div class="readme-header">Lewis003 / <strong>README</strong>.md</div>
+    <div class="row full"><img data-card="header" alt="Header" /></div>
+    <div class="row full"><img data-card="about" alt="About" /></div>
+    <div class="row full"><img data-card="stack" alt="Stack" /></div>
+    <div class="row pair">
+      <img data-card="stats" alt="Stats" />
+      <img data-card="languages" alt="Languages" />
+    </div>
+    <div class="row full"><img data-card="streak" alt="Streak" /></div>
+    <div class="row full"><img data-card="projects-heading" alt="Projects" /></div>
+    <div class="row pair">
+      <a href="https://github.com/Lewis003/taison-autospa" target="_blank" rel="noreferrer"><img data-card="project-1" alt="taison-autospa" /></a>
+      <a href="https://github.com/Lewis003/my-website" target="_blank" rel="noreferrer"><img data-card="project-2" alt="my-website" /></a>
+    </div>
+    <div class="row pair">
+      <a href="https://github.com/Lewis003/recipehub" target="_blank" rel="noreferrer"><img data-card="project-3" alt="recipehub" /></a>
+      <a href="https://github.com/Lewis003/Grading-System" target="_blank" rel="noreferrer"><img data-card="project-4" alt="Grading-System" /></a>
+    </div>
+    <div class="row links">
+      <a href="https://x.com/Lemuel_wis" target="_blank" rel="noreferrer"><img data-card="link-1" alt="X / Twitter" /></a>
+      <a href="https://github.com/Lewis003" target="_blank" rel="noreferrer"><img data-card="link-2" alt="GitHub" /></a>
+      <a href="https://www.linkedin.com/in/lewis-sila" target="_blank" rel="noreferrer"><img data-card="link-3" alt="LinkedIn" /></a>
+      <a href="mailto:lewisshamal@gmail.com"><img data-card="link-4" alt="Email" /></a>
+    </div>
+    <div class="row full"><img data-card="footer" alt="Footer" /></div>
+  </main>
+
+  <script>
+    let mode = 'dark';
+    const btn = document.getElementById('toggle');
+    function applyMode() {
+      document.body.classList.toggle('light', mode === 'light');
+      btn.textContent = mode === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode';
+      document.querySelectorAll('img[data-card]').forEach((img) => {
+        img.src = `profile/cards/${img.dataset.card}-${mode}.svg`;
+      });
+    }
+    btn.addEventListener('click', () => {
+      mode = mode === 'dark' ? 'light' : 'dark';
+      applyMode();
+    });
+    applyMode();
+  </script>
+</body>
+</html>

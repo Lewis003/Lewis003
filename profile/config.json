@@ -1,0 +1,136 @@
+{
+  "username": "Lewis003",
+  "headerName": "LEWIS",
+  "fullName": "Lewis Sila",
+  "role": "Full stack developer · PHP, Laravel & JavaScript",
+  "location": "Nairobi, Kenya",
+  "avatar": "profile/avatar.jpg",
+  "avatarCrop": {
+    "x": 0.12,
+    "y": 0.04,
+    "size": 0.76,
+    "removeBackground": true
+  },
+  "palette": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "avatarShades": ["#F1E2DD", "#F9DBD6", "#F7BEB6", "#F08A80", "#E74B46", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "avatarShades": ["#24100F", "#420B0F", "#6B0E14", "#9A1218", "#C8141A", "#E1141A", "#FF5A5E"]
+    }
+  },
+  "about": [
+    {
+      "message": "building scalable web apps & APIs with Laravel and JS",
+      "date": "today"
+    },
+    {
+      "message": "refining query performance, indexing & clean UI flows",
+      "date": "this week"
+    },
+    {
+      "message": "shipped Taison Group careers portal 4-step wizard",
+      "date": "last month"
+    },
+    {
+      "message": "built Taison AutoSpa POS & bay command center",
+      "date": "2026"
+    },
+    {
+      "message": "started as Full Stack Developer at Taison Group",
+      "date": "2024"
+    },
+    {
+      "message": "init: software engineering, Nairobi, Kenya",
+      "date": "2022"
+    }
+  ],
+  "stack": [
+    { "name": "PHP", "slug": "php" },
+    { "name": "Laravel", "slug": "laravel" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "React", "slug": "react" },
+    { "name": "Vue.js", "slug": "vuedotjs" },
+    { "name": "HTML5", "slug": "html5" },
+    { "name": "CSS3", "slug": "css" },
+    { "name": "Tailwind", "slug": "tailwindcss" },
+    { "name": "Bootstrap", "slug": "bootstrap" },
+    { "name": "MySQL", "slug": "mysql" },
+    { "name": "PostgreSQL", "slug": "postgresql" },
+    { "name": "Redis", "slug": "redis" },
+    { "name": "Git", "slug": "git" },
+    { "name": "GitHub", "slug": "github" },
+    { "name": "Postman", "slug": "postman" },
+    { "name": "Python", "slug": "python" }
+  ],
+  "projects": [
+    {
+      "name": "taison-autospa",
+      "url": "https://github.com/Lewis003/taison-autospa",
+      "description": "Carwash service-management system and POS Command Center with bay locking and financial ledgers.",
+      "language": "Laravel / Blade",
+      "languageColor": "#FF2D20",
+      "tags": ["POS", "Ledger", "Laravel"]
+    },
+    {
+      "name": "my-website",
+      "url": "https://github.com/Lewis003/my-website",
+      "description": "Dynamic recipes web application built with PHP for browsing and sharing home-cooked dishes.",
+      "language": "PHP",
+      "languageColor": "#777BB4",
+      "tags": ["PHP", "Recipes", "Web App"]
+    },
+    {
+      "name": "recipehub",
+      "url": "https://github.com/Lewis003/recipehub",
+      "description": "Clean frontend site to add, organize, and discover favorite recipes across categories.",
+      "language": "CSS",
+      "languageColor": "#663399",
+      "tags": ["UI", "Recipes", "Frontend"]
+    },
+    {
+      "name": "Grading-System",
+      "url": "https://github.com/Lewis003/Grading-System",
+      "description": "Lightweight academic grading system implemented in C++ for automated score computation.",
+      "language": "C++",
+      "languageColor": "#F34B7D",
+      "tags": ["C++", "CLI", "Algorithms"]
+    }
+  ],
+  "links": [
+    {
+      "label": "X / Twitter",
+      "handle": "@Lemuel_wis",
+      "url": "https://x.com/Lemuel_wis",
+      "slug": "x"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@Lewis003",
+      "url": "https://github.com/Lewis003",
+      "slug": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "lewis-sila",
+      "url": "https://www.linkedin.com/in/lewis-sila",
+      "slug": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "lewisshamal",
+      "url": "mailto:lewisshamal@gmail.com",
+      "slug": "gmail"
+    }
+  ]
+}
