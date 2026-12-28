@@ -117,26 +117,10 @@
         }
       
 
-        .sb-1-2 { animation: drop-1-2 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes drop-1-2 {
-          0%, 5.90% { opacity: 0; transform: translateY(-28px); }
-          10.10%, 88% { opacity: 1; transform: translateY(0); }
-          95%, 100% { opacity: 0; transform: translateY(8px); }
-        }
-      
-
-        .sb-1-3 { animation: drop-1-3 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes drop-1-3 {
-          0%, 6.80% { opacity: 0; transform: translateY(-28px); }
-          11.00%, 88% { opacity: 1; transform: translateY(0); }
-          95%, 100% { opacity: 0; transform: translateY(8px); }
-        }
-      
-
       .sv-1 { animation: svIn-1 12s ease-out infinite; }
       @keyframes svIn-1 {
-        0%, 11.70% { opacity: 0; transform: translateY(6px); }
-        15.50%, 88% { opacity: 1; transform: translateY(0); }
+        0%, 9.90% { opacity: 0; transform: translateY(6px); }
+        13.70%, 88% { opacity: 1; transform: translateY(0); }
         95%, 100% { opacity: 0; }
       }
     
@@ -205,18 +189,10 @@
         }
       
 
-        .sb-4-5 { animation: drop-4-5 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        @keyframes drop-4-5 {
-          0%, 14.90% { opacity: 0; transform: translateY(-28px); }
-          19.10%, 88% { opacity: 1; transform: translateY(0); }
-          95%, 100% { opacity: 0; transform: translateY(8px); }
-        }
-      
-
       .sv-4 { animation: svIn-4 12s ease-out infinite; }
       @keyframes svIn-4 {
-        0%, 19.80% { opacity: 0; transform: translateY(6px); }
-        23.60%, 88% { opacity: 1; transform: translateY(0); }
+        0%, 18.90% { opacity: 0; transform: translateY(6px); }
+        22.70%, 88% { opacity: 1; transform: translateY(0); }
         95%, 100% { opacity: 0; }
       }
     
@@ -242,12 +218,12 @@
     
       <rect x="74.4" y="302" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="74.4" y="278" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="74.4" y="254" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="74.4" y="230" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="74.4" y="206" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="74.4" y="182" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="74.4" y="158" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="74.4" y="134" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="74.4" y="110" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/>
       <rect class="sb sb-0-0" x="74.4" y="302" width="54" height="19" rx="4" fill="#F7C6BF"/><rect class="sb sb-0-1" x="74.4" y="278" width="54" height="19" rx="4" fill="#F7C6BF"/><rect class="sb sb-0-2" x="74.4" y="254" width="54" height="19" rx="4" fill="#F08A80"/><rect class="sb sb-0-3" x="74.4" y="230" width="54" height="19" rx="4" fill="#F08A80"/><rect class="sb sb-0-4" x="74.4" y="206" width="54" height="19" rx="4" fill="#E1141A"/><rect class="sb sb-0-5" x="74.4" y="182" width="54" height="19" rx="4" fill="#E1141A"/><rect class="sb sb-0-6" x="74.4" y="158" width="54" height="19" rx="4" fill="#E1141A"/><rect class="sb sb-0-7" x="74.4" y="134" width="54" height="19" rx="4" fill="#9A0B10"/><rect class="sb sb-0-8" x="74.4" y="110" width="54" height="19" rx="4" fill="#9A0B10"/>
-      <text class="sv sv-0" x="101.4" y="98" font-size="18" font-weight="700" fill="#1E0B0C" text-anchor="middle">247</text>
+      <text class="sv sv-0" x="101.4" y="98" font-size="18" font-weight="700" fill="#1E0B0C" text-anchor="middle">248</text>
       <text x="101.4" y="350" font-size="13" font-weight="700" fill="#7A5E5A" text-anchor="middle">Commits</text>
     
       <rect x="181.2" y="302" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="181.2" y="278" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="181.2" y="254" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="181.2" y="230" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="181.2" y="206" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="181.2" y="182" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="181.2" y="158" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="181.2" y="134" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="181.2" y="110" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/>
-      <rect class="sb sb-1-0" x="181.2" y="302" width="54" height="19" rx="4" fill="#F7C6BF"/><rect class="sb sb-1-1" x="181.2" y="278" width="54" height="19" rx="4" fill="#F7C6BF"/><rect class="sb sb-1-2" x="181.2" y="254" width="54" height="19" rx="4" fill="#F08A80"/><rect class="sb sb-1-3" x="181.2" y="230" width="54" height="19" rx="4" fill="#F08A80"/>
-      <text class="sv sv-1" x="208.2" y="218" font-size="18" font-weight="700" fill="#1E0B0C" text-anchor="middle">12</text>
+      <rect class="sb sb-1-0" x="181.2" y="302" width="54" height="19" rx="4" fill="#F7C6BF"/><rect class="sb sb-1-1" x="181.2" y="278" width="54" height="19" rx="4" fill="#F7C6BF"/>
+      <text class="sv sv-1" x="208.2" y="266" font-size="18" font-weight="700" fill="#1E0B0C" text-anchor="middle">2</text>
       <text x="208.2" y="350" font-size="13" font-weight="700" fill="#7A5E5A" text-anchor="middle">PRs</text>
     
       <rect x="288.0" y="302" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="288.0" y="278" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="288.0" y="254" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="288.0" y="230" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="288.0" y="206" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="288.0" y="182" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="288.0" y="158" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="288.0" y="134" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="288.0" y="110" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/>
@@ -261,8 +237,8 @@
       <text x="421.8" y="350" font-size="13" font-weight="700" fill="#7A5E5A" text-anchor="middle">Stars</text>
     
       <rect x="501.6" y="302" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="501.6" y="278" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="501.6" y="254" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="501.6" y="230" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="501.6" y="206" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="501.6" y="182" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="501.6" y="158" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="501.6" y="134" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/><rect x="501.6" y="110" width="54" height="19" rx="4" fill="#F1E2DD" opacity="0.55"/>
-      <rect class="sb sb-4-0" x="501.6" y="302" width="54" height="19" rx="4" fill="#F7C6BF"/><rect class="sb sb-4-1" x="501.6" y="278" width="54" height="19" rx="4" fill="#F7C6BF"/><rect class="sb sb-4-2" x="501.6" y="254" width="54" height="19" rx="4" fill="#F08A80"/><rect class="sb sb-4-3" x="501.6" y="230" width="54" height="19" rx="4" fill="#F08A80"/><rect class="sb sb-4-4" x="501.6" y="206" width="54" height="19" rx="4" fill="#E1141A"/><rect class="sb sb-4-5" x="501.6" y="182" width="54" height="19" rx="4" fill="#E1141A"/>
-      <text class="sv sv-4" x="528.6" y="170" font-size="18" font-weight="700" fill="#1E0B0C" text-anchor="middle">39</text>
+      <rect class="sb sb-4-0" x="501.6" y="302" width="54" height="19" rx="4" fill="#F7C6BF"/><rect class="sb sb-4-1" x="501.6" y="278" width="54" height="19" rx="4" fill="#F7C6BF"/><rect class="sb sb-4-2" x="501.6" y="254" width="54" height="19" rx="4" fill="#F08A80"/><rect class="sb sb-4-3" x="501.6" y="230" width="54" height="19" rx="4" fill="#F08A80"/><rect class="sb sb-4-4" x="501.6" y="206" width="54" height="19" rx="4" fill="#E1141A"/>
+      <text class="sv sv-4" x="528.6" y="194" font-size="18" font-weight="700" fill="#1E0B0C" text-anchor="middle">16</text>
       <text x="528.6" y="350" font-size="13" font-weight="700" fill="#7A5E5A" text-anchor="middle">Repos</text>
     
   
