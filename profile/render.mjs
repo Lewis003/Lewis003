@@ -1181,9 +1181,9 @@ async function renderProjectsHeading(palette, fonts) {
     <rect class="ph-dot" x="30" y="26.5" width="9" height="9" rx="2" fill="${palette.squares[3]}"/>
     <text x="48" y="36" font-size="15" font-weight="700" fill="${palette.text}">projects</text>
     <text x="142" y="36" font-size="12.5" font-weight="400" fill="${palette.muted}">ls ~/repos --featured</text>
-    <text x="${width - 32}" y="36" font-size="12" font-weight="400" fill="${palette.muted}" text-anchor="end">click any card to view repo ↗</text>
+    <text x="${width - 32}" y="36" font-size="12" font-weight="400" fill="${palette.muted}" text-anchor="end">click any card to open ↗</text>
   `;
-  const fontsCss = await buildFontCss(fonts, 'projects ls ~/repos --featured click any card to view repo ↗');
+  const fontsCss = await buildFontCss(fonts, 'projects ls ~/repos --featured click any card to open ↗');
   return wrapSvg({ width, height, title: 'Featured Projects', css, body, fontsCss });
 }
 

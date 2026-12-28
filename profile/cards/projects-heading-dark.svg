@@ -38,6 +38,6 @@
     <rect class="ph-dot" x="30" y="26.5" width="9" height="9" rx="2" fill="#E1141A"/>
     <text x="48" y="36" font-size="15" font-weight="700" fill="#FBF3EC">projects</text>
     <text x="142" y="36" font-size="12.5" font-weight="400" fill="#A98F8B">ls ~/repos --featured</text>
-    <text x="1248" y="36" font-size="12" font-weight="400" fill="#A98F8B" text-anchor="end">click any card to view repo ↗</text>
+    <text x="1248" y="36" font-size="12" font-weight="400" fill="#A98F8B" text-anchor="end">click any card to open ↗</text>
   
 </svg>

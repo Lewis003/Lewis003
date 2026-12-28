@@ -39,15 +39,15 @@
       "date": "this week"
     },
     {
-      "message": "shipped Taison Group careers portal 4-step wizard",
+      "message": "deployed personal developer portfolio on Cloudflare Workers",
       "date": "last month"
     },
     {
-      "message": "built Taison AutoSpa POS & bay command center",
+      "message": "building full-stack management & POS systems",
       "date": "2026"
     },
     {
-      "message": "started as Full Stack Developer at Taison Group",
+      "message": "started working professionally as a Full Stack Developer",
       "date": "2024"
     },
     {
@@ -75,28 +75,12 @@
   ],
   "projects": [
     {
-      "name": "lewis-sila-portfolio",
+      "name": "Lewis Sila Portfolio",
       "url": "https://lewis-sila-portfolio.lewisshamal.workers.dev/",
-      "description": "Full stack developer portfolio featuring the Taison Group case study & interactive UI on Cloudflare Workers.",
-      "language": "HTML / JS",
-      "languageColor": "#E34C26",
+      "description": "My live developer portfolio featuring interactive UI, case studies & responsive design on Cloudflare Workers.",
+      "language": "Live Site",
+      "languageColor": "#E1141A",
       "tags": ["Portfolio", "Cloudflare", "Live"]
-    },
-    {
-      "name": "taison-autospa",
-      "url": "https://github.com/Lewis003/taison-autospa",
-      "description": "Carwash service-management system and POS Command Center with bay locking and financial ledgers.",
-      "language": "Laravel / Blade",
-      "languageColor": "#FF2D20",
-      "tags": ["POS", "Ledger", "Laravel"]
-    },
-    {
-      "name": "my-website",
-      "url": "https://github.com/Lewis003/my-website",
-      "description": "Dynamic recipes web application built with PHP for browsing and sharing home-cooked dishes.",
-      "language": "PHP",
-      "languageColor": "#777BB4",
-      "tags": ["PHP", "Recipes", "Web App"]
     },
     {
       "name": "recipehub",
@@ -105,6 +89,22 @@
       "language": "CSS",
       "languageColor": "#663399",
       "tags": ["UI", "Recipes", "Frontend"]
+    },
+    {
+      "name": "Grading-System",
+      "url": "https://github.com/Lewis003/Grading-System",
+      "description": "Lightweight academic grading system implemented in C++ for automated score computation.",
+      "language": "C++",
+      "languageColor": "#F34B7D",
+      "tags": ["C++", "CLI", "Algorithms"]
+    },
+    {
+      "name": "PointOfSaleSystem",
+      "url": "https://github.com/Lewis003/PointOfSaleSystem",
+      "description": "Console point-of-sale billing and transaction workflow implemented in C.",
+      "language": "C",
+      "languageColor": "#555555",
+      "tags": ["C", "POS", "CLI"]
     }
   ],
   "links": [
