@@ -231,7 +231,7 @@
         <rect x="838" y="72" width="410" height="52" rx="10" fill="#1B0D0E" stroke="#2E1A1C" stroke-width="1"/>
         <text x="856" y="93" font-size="10.5" font-weight="700" fill="#A98F8B">TOTAL CONTRIBUTIONS</text>
         <text x="856" y="112" font-size="12" font-weight="400" fill="#A98F8B">Past 365 days</text>
-        <text x="1230" y="105" font-size="20" font-weight="700" fill="#FBF3EC" text-anchor="end">255</text>
+        <text x="1230" y="105" font-size="20" font-weight="700" fill="#FBF3EC" text-anchor="end">256</text>
       </g>
     
       <g class="kp kp1">
